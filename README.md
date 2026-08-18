@@ -1,6 +1,6 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> Hi, I'm Kariveti Sandeep Varma
 
-<h3 align="center">🚀 Java Full Stack Developer | Software Engineer | API Testing Enthusiast</h3>
+<h3 align="center">🚀 Java Full Stack Developer | Software Engineer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Software+Engineer;Always+Learning+New+Technologies" />
