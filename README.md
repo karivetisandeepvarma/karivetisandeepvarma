@@ -1,183 +1,94 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> Hi, I'm Kariveti Sandeep Varma
-
-<h3 align="center">🚀 Java Full Stack Developer | Software Engineer </h3>
+# Hi, I'm Sandeep Varma Kariveti 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Software+Engineer;Always+Learning+New+Technologies" />
+  <strong>Java Full Stack Developer | Software Engineer</strong><br/>
+  Building backend applications and learning by solving real-world problems.
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandeep-varma-kariveti-09a841350">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:karivetisandeepvarma@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/karivetisandeepvarma">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ## 👨‍💻 About Me
 
-🎓 I'm **Kariveti Sandeep Varma**, a passionate **Java Full Stack Developer** and **Electronics & Communication Engineering Graduate (2026)** with a strong interest in designing scalable software applications and solving real-world problems.
+- 🎓 2026 B.Tech graduate in **Electronics and Communication Engineering**.
+- 💻 Trained in **Java Full Stack Development** at FLM EduTech.
+- 🔧 Interested in building backend services, REST APIs, and database-driven web applications.
+- 📚 Strengthening my knowledge of **Data Structures & Algorithms, OOP, and software engineering fundamentals**.
+- 🌱 Currently developing my skills in Spring Boot, secure API development, and cloud technologies.
 
-💻 I enjoy developing modern web applications using **Java, Spring Boot, React.js, MySQL, and REST APIs**, while continuously exploring cloud technologies and software engineering best practices.
+## 🛠️ Technical Skills
 
-🔍 Alongside full-stack development, I have practical experience in **API Testing**, **Database Design**, **Git & GitHub**, and **Software Development Life Cycle (SDLC)**.
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, SQL, JavaScript |
+| Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JDBC, Servlets, JSP |
+| APIs & Security | REST APIs, JWT, Spring Security, Swagger / OpenAPI |
+| Frontend | HTML5, CSS3, Bootstrap |
+| Databases & Caching | MySQL, Redis, Caffeine |
+| Tools | Git, GitHub, Maven, Postman, Eclipse |
+| Fundamentals | Data Structures & Algorithms, OOP, Collections, Exception Handling, Multithreading, Operating Systems |
 
-⚡ My academic journey also includes **VLSI Design**, where I designed and verified an **AHB to AXI Bridge** using Verilog and SystemVerilog.
+## 🚀 Featured Projects
 
-🌱 I'm constantly improving my skills by building projects, learning modern technologies, and contributing to GitHub.
+### 1. [Order Management System](https://github.com/karivetisandeepvarma/OrderManagement)
 
----
+**Java 21 · Spring Boot · Spring Data JPA · Hibernate · MySQL · REST APIs**
 
-## 🚀 Current Focus
+- Developed **14 REST API endpoints** for item management, inventory operations, and order lifecycle workflows.
+- Implemented stock validation and automatic inventory updates to help prevent overselling.
+- Used DTOs, JPA entity relationships, custom exceptions, and global exception handling.
+- Documented APIs with Swagger / OpenAPI and tested endpoints using Postman.
 
-- 🌱 Learning Advanced Spring Boot
-- ☁️ Exploring AWS Cloud Services
-- 💻 Building Full Stack Java Applications
-- 🔗 Developing Secure REST APIs
-- 📚 Practicing Data Structures & Algorithms
-- 🧪 API Testing using Postman
-- 🚀 Open Source Contributions
+### 2. [CampusConnect – Student Management System](https://github.com/karivetisandeepvarma/CampusConnect)
 
----
+**Java · Spring MVC · Hibernate · MySQL · JSP · Maven**
 
-## 💼 Tech Stack
+- Built a student and admin management application with student records and marks management.
+- Implemented **13 controller endpoints** for student, admin, and results-related operations.
+- Used MVC and DAO patterns with JSP-based dynamic views.
 
-### Programming Languages
+### 3. [Employee Management System](https://github.com/karivetisandeepvarma/EmployeeManagement)
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql,mongodb" />
-</p>
+**Java · Spring MVC · Hibernate · MySQL · JSP · Maven**
 
-### Backend
+- Developed an employee management web application with admin-facing functionality.
+- Implemented employee create, view, update, and delete operations.
+- Used Spring MVC for request handling, Hibernate for ORM, JSP for dynamic pages, and MySQL for persistence.
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,hibernate" />
-</p>
+## 💼 Training
 
-### Frontend
+**AI-Powered Java Full Stack Development Trainee — FLM EduTech**  
+*June 2026 – November 2026*
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,bootstrap" />
-</p>
+- Built Java web applications using JSP, Servlets, Spring MVC, Hibernate, and MySQL.
+- Developed a Spring Boot backend application using Spring Data JPA and MySQL.
+- Practised REST API development, database operations, exception handling, and API testing with Postman.
+- Gained hands-on exposure to Spring Security, JWT, and caching with Caffeine and Redis.
 
-### Tools & Platforms
+## 🎓 Education
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,aws,eclipse" />
-</p>
+**B.Tech — Electronics and Communication Engineering**  
+JNTUA College of Engineering, Pulivendula  
+2022 – 2026 | CGPA: 8.49/10
 
----
+## 🤝 Let's Connect
 
-# 🚀 Featured Projects
-
-### 🏦 Banking Management System (ATM Simulator)
-
-✔ Java Swing Desktop Application
-
-✔ JDBC + MySQL
-
-✔ Account Creation
-
-✔ Deposit & Withdrawal
-
-✔ Mini Statement
-
-✔ PIN Authentication
-
----
-
-### 🏥 Hospital Management System
-
-✔ Spring Boot
-
-✔ REST APIs
-
-✔ MySQL
-
-✔ HTML CSS Bootstrap
-
-✔ Appointment Management
-
----
-
-### 🔗 GitHub REST API Testing
-
-✔ Postman
-
-✔ Authentication
-
-✔ CRUD Operations
-
-✔ JavaScript Assertions
-
-✔ JSON Validation
-
----
-
-### ⚡ AHB to AXI Bridge
-
-✔ Verilog
-
-✔ SystemVerilog
-
-✔ Xilinx Vivado
-
-✔ RTL Design
-
-✔ Functional Verification
-
----
-
-### 📡 Smart Wireless Notice Board
-
-✔ Arduino Uno
-
-✔ Bluetooth HC-05
-
-✔ Embedded C
-
-✔ LCD Display
-
----
-
-## 🎯 Career Objective
-
-I aspire to become a **Software Development Engineer** by building scalable, secure, and high-performance applications that solve real-world problems.
-
-I enjoy learning new technologies, collaborating with teams, and continuously improving my technical expertise.
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/karivetisandeepvarma">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kariveti-sandeep-varma-09a841350">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:karivetisandeepvarma@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://sandeep-varma-portfolio.lovable.app">
-<img src="https://img.shields.io/badge/Portfolio-00C4FF?style=for-the-badge&logo=google-chrome"/>
-</a>
-
-</p>
-
----
-
-## 💡 Quote
-
-> **"Code. Learn. Build. Repeat."**
+- LinkedIn: [Sandeep Varma Kariveti](https://www.linkedin.com/in/sandeep-varma-kariveti-09a841350/)
+- Email: [karivetisandeepvarma@gmail.com](mailto:karivetisandeepvarma@gmail.com)
+- GitHub: [karivetisandeepvarma](https://github.com/karivetisandeepvarma)
+- Portfolio: [My Portfolio](https://sandeep-varma-portfolio.lovable.app)
 
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=karivetisandeepvarma&label=Profile+Views&color=0e75b6&style=flat" />
+  <i>Learn continuously. Build consistently. Improve every day. 🚀</i>
 </p>
-
----
-
-<h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
-</h3>
